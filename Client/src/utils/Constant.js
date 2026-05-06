@@ -2,7 +2,7 @@ import abi from "./Transaction.json";
 
 export const contractABI = abi.abi;
 
-export const contractAddress = ""; // Enter your ContractAddress here.
+export const contractAddress = "0xba85B8D87b4E0CE6E262b6CB0B779CC3d9BaeD7a"; // Enter your ContractAddress here.
 // This variable stores the address of the deployed smart contract. If you have deployed your own contract, replace the empty string with the address of your contract.
 
 // If you can't find the `contractAddress` in the compiled `Transaction.json` file,
